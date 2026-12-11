@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Engineering — Expertise | Dinesh S J</title>
+  <meta name="description" content="Data provenance, cutoff-time historical replay, chronological feature ordering, and review-pipeline persistence across SensorGuard AI, Access Obstacle Atlas, and LingaaSys." />
+  <link rel="icon" href="../../assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('dinesh-portfolio-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../../assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="header-wrap">
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5h10l-4 6H4l4-6zm2 8h10l-4 6H6l4-6z"/>
+          </svg>
+        </span>
+        <span>Dinesh<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Site sections">
+        <a class="nav-link" href="../../index.html">Home</a>
+        <a class="nav-link is-active" aria-current="page" href="../../expertise/">Expertise</a>
+        <a class="nav-link" href="../../projects/">Projects</a>
+        <a class="nav-link" href="../../writing/">Writing</a>
+        <a class="nav-link" href="../../about/">About</a>
+        <a class="nav-link" href="../../faq/">FAQs</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+          <span data-theme-icon>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </span>
+        </button>
+        <a class="nav-cta" href="../../contact/">Let’s Talk</a>
+      </div>
+
+      <button class="mobile-menu-btn" type="button" data-mobile-open aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+    </header>
+  </div>
+
+  <div class="mobile-drawer" id="mobile-nav-drawer" data-mobile-drawer hidden role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <a class="brand" href="../../index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5h10l-4 6H4l4-6zm2 8h10l-4 6H6l4-6z"/></svg>
+          </span>
+          <span>Dinesh<span class="brand-dot">.</span></span>
+        </a>
+        <button class="mobile-close-btn" type="button" data-mobile-close aria-label="Close navigation menu">&times;</button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Mobile site sections">
+        <a class="mobile-nav-link" href="../../index.html">Home</a>
+        <a class="mobile-nav-link is-active" aria-current="page" href="../../expertise/">Expertise</a>
+        <a class="mobile-nav-link" href="../../projects/">Projects</a>
+        <a class="mobile-nav-link" href="../../writing/">Writing</a>
+        <a class="mobile-nav-link" href="../../about/">About</a>
+        <a class="mobile-nav-link" href="../../faq/">FAQs</a>
+        <a class="mobile-nav-link" href="../../contact/">Contact</a>
+      </nav>
+      <div class="mobile-drawer-actions">
+        <button class="mobile-theme-btn" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+          <span data-theme-icon></span>
+          <span data-theme-label>Dark Theme</span>
+        </button>
+        <a class="faq-amber-btn" href="../../contact/">Connect via Profiles</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="masthead">
+      <div class="container">
+        <h1 class="masthead-title">Data Engineering</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../expertise/">Expertise</a>
+          <span aria-hidden="true">/</span>
+          <span class="breadcrumb-current" aria-current="page">Data Engineering</span>
+        </nav>
+      </div>
+    </section>
+
+    <div class="topic-strip" aria-label="AI engineering focus areas">
+      <div class="topic-track">
+        <span class="topic-item">LLM Evaluation</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Time-Series Forecasting</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Computer Vision</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Data Engineering</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">ML Reliability</span>
+      </div>
+    </div>
+
+    <section class="band-light">
+      <div class="container">
+        <figure class="detail-hero-media" style="margin: 0 0 clamp(28px, 4vw, 44px);">
+          <img
+            src="../../assets/images/sensorguard-pipeline.svg"
+            alt="SensorGuard AI data architecture showing 60/20/20 chronological split, seeded synthetic benchmark pipeline, and OpenAQ historical replay recording source provenance and cutoff availability"
+            width="720"
+            height="420"
+          />
+          <figcaption class="detail-hero-caption">
+            Data pipeline design in SensorGuard AI: chronological 60/20/20 feature ordering for the seeded synthetic benchmark paired with OpenAQ historical replay recording source provenance and cutoff availability.
+          </figcaption>
+        </figure>
+
+        <div class="detail-intro-grid">
+          <div>
+            <span class="eyebrow">
+              <svg class="eyebrow-dots" viewBox="0 0 34 14" aria-hidden="true">
+                <circle cx="7" cy="7" r="6" fill="currentColor"/>
+                <path d="M16 1a6 6 0 0 1 0 12z" fill="#FEA00A"/>
+                <path d="M24 1a6 6 0 0 1 0 12z" fill="#FFB432"/>
+              </svg>
+              <span>Capability Detail</span>
+            </span>
+            <h2 class="section-title">Provenance, Replay &amp; <span class="accent-span">Data Availability</span><svg class="sprout-mark" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 16c1-4 3-7 6-9-1 4-3 7-6 9zm5 2c3-2 7-4 10-4-3 3-6 4-10 4zm-4-7c0-3 1-6 3-8 0 3 0 6-3 8z"/></svg></h2>
+
+            <div class="detail-lead">
+              <span class="initial-badge is-amber" aria-hidden="true">D</span>
+              <p>
+                A model evaluation is only as trustworthy as the measurement history and availability constraints behind its inputs. SensorGuard AI investigates how provenance, observation gaps, and cutoff timestamps change downstream behavior—while Access Obstacle Atlas keeps raw detector proposals separate from human adjudication records.
+              </p>
+            </div>
+
+            <p>
+              In SensorGuard AI, time-ordered features respect a strict 60/20/20 chronological boundary so later measurements never leak into earlier windows. A dedicated OpenAQ replay workflow records source provenance and reconstructs only the historical readings available at a given cutoff (requiring provider API access), exposed cleanly alongside the synthetic benchmark through a Python CLI and read-only FastAPI endpoint.
+            </p>
+            <p style="margin-top: 12px;">
+              In Access Obstacle Atlas, data persistence splits intentionally between device-local browser reviews and a shared Python and Streamlit conflict queue that tracks reviewer disagreements for reliability estimation. These pipeline habits build on prior work as a Software Engineer Trainee in data engineering and data platforms at LingaaSys.
+            </p>
+            <p style="margin-top: 16px;">
+              <a class="text-link" href="../../projects/sensorguard-ai/">Inspect SensorGuard AI pipeline details &rarr;</a>
+            </p>
+          </div>
+
+          <aside class="facts-card" aria-label="Data engineering evidence summary">
+            <div>
+              <div class="fact-label">Primary Case Study</div>
+              <div class="fact-value">SensorGuard AI &middot; Access Obstacle Atlas</div>
+            </div>
+            <div>
+              <div class="fact-label">Previous Experience</div>
+              <div class="fact-value">Software Engineer Trainee &middot; LingaaSys</div>
+            </div>
+            <div>
+              <div class="fact-label">Leakage Control</div>
+              <div class="fact-value">Chronological 60/20/20 Feature Splits</div>
+            </div>
+            <div>
+              <div class="fact-label">Provenance Workflow</div>
+              <div class="fact-value">OpenAQ Cutoff Replay &amp; Freshness Logs</div>
+            </div>
+            <div>
+              <div class="fact-label">Serving &amp; Persistence</div>
+              <div class="fact-value">Python CLI &middot; FastAPI &middot; Streamlit</div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="detail-section">
+          <h3>Data Engineering Capabilities</h3>
+          <p>Pipeline design choices that keep evaluation timestamps, data provenance, and human review metadata inspectable.</p>
+          <ul class="check-grid">
+            <li class="check-item"><span class="check-circle" aria-hidden="true">&#10003;</span><span>Chronological lag-feature pipelines</span></li>
+            <li class="check-item"><span class="check-circle" aria-hidden="true">&#10003;</span><span>Cutoff-time historical replay</span></li>
+            <li class="check-item"><span class="check-circle" aria-hidden="true">&#10003;</span><span>Source provenance recording</span></li>
+            <li class="check-item"><span class="check-circle" aria-hidden="true">&#10003;</span><span>Controlled observation masking</span></li>
+            <li class="check-item"><span class="check-circle" aria-hidden="true">&#10003;</span><span>Freshness state audit rules</span></li>
+            <li class="check-item"><span class="check-circle" aria-hidden="true">&#10003;</span><span>Read-only FastAPI &amp; CLI interfaces</span></li>
+            <li class="check-item"><span class="check-circle" aria-hidden="true">&#10003;</span><span>Local vs. shared review persistence</span></li>
+            <li class="check-item"><span class="check-circle" aria-hidden="true">&#10003;</span><span>Adjudicated conflict queue tracking</span></li>
+          </ul>
+        </div>
+
+        <div class="detail-section">
+          <h3>Downstream Pipeline States &amp; Lineage</h3>
+          <div class="paired-media">
+            <figure class="media-figure" style="margin: 0;">
+              <img
+                src="../../assets/images/sensorguard-hero.svg"
+                alt="SensorGuard AI freshness gating illustration showing publish, caution, and abstain states driven by sensor data age during a simulated outage window"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+              <figcaption>Freshness gating in SensorGuard AI reacting to input staleness across simulated sensor outages before forecasts are published.</figcaption>
+            </figure>
+            <figure class="media-figure" style="margin: 0;">
+              <img
+                src="../../assets/images/obstacle-atlas-hero.svg"
+                alt="Access Obstacle Atlas annotation lineage keeping automated SSDLite MobileNet v2 detector proposals distinct from human reviewer decisions and conflict queue entries"
+                width="800"
+                height="500"
+                loading="lazy"
+              />
+              <figcaption>Data lineage in Access Obstacle Atlas preserving detector proposals, human region marks, and conflict-queue entries separately.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h3>Focused Application Areas</h3>
+          <p>Data engineering tasks backed by Dinesh’s public ML repositories and LingaaSys trainee background.</p>
+          <div class="domain-grid">
+            <article class="domain-card">
+              <span class="initial-badge is-amber" aria-hidden="true">01</span>
+              <h4>Historical Cutoff Replay</h4>
+              <p>Replaying OpenAQ observations strictly as available at decision time when provider access is enabled.</p>
+            </article>
+            <article class="domain-card">
+              <span class="initial-badge is-amber" aria-hidden="true">02</span>
+              <h4>Freshness Auditing</h4>
+              <p>Tracking observation age explicitly so downstream forecast consumers receive clear publish, caution, or abstain flags.</p>
+            </article>
+            <article class="domain-card">
+              <span class="initial-badge is-amber" aria-hidden="true">03</span>
+              <h4>Annotation Lineage</h4>
+              <p>Storing device-local browser detections apart from shared Streamlit conflict queues and reliability estimates.</p>
+            </article>
+            <article class="domain-card">
+              <span class="initial-badge is-amber" aria-hidden="true">04</span>
+              <h4>Reproducible Serving</h4>
+              <p>Wrapping Python evaluation pipelines in deterministic CLIs and read-only FastAPI endpoints for inspection.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <h3>Practical Engineering Benefits</h3>
+          <ul class="benefits-list">
+            <li>
+              <span class="check-circle" aria-hidden="true">&#10003;</span>
+              <span>Eliminates look-ahead leakage by enforcing chronological ordering and cutoff-time historical replay.</span>
+            </li>
+            <li>
+              <span class="check-circle" aria-hidden="true">&#10003;</span>
+              <span>Preserves source provenance and freshness metadata alongside model outputs so failures stay explainable.</span>
+            </li>
+            <li>
+              <span class="check-circle" aria-hidden="true">&#10003;</span>
+              <span>Keeps disagreement records intact in Access Obstacle Atlas rather than overwriting conflicting reviewer inputs.</span>
+            </li>
+            <li>
+              <span class="check-circle" aria-hidden="true">&#10003;</span>
+              <span>Separates local synthetic verification from provider-gated OpenAQ workflows for safe public reproducibility.</span>
+            </li>
+          </ul>
+
+          <div class="about-actions-row" style="margin-top: 24px;">
+            <a class="split-cta" href="../../projects/sensorguard-ai/">
+              <span class="split-cta-label">Read SensorGuard AI Case Study</span>
+              <span class="split-cta-circle" aria-hidden="true">&#8594;</span>
+            </a>
+            <a class="text-link" href="../../projects/access-obstacle-atlas/">Read Access Obstacle Atlas &rarr;</a>
+            <a class="text-link" href="https://github.com/Dinesh0401/SensorGuard-AI#readme" target="_blank" rel="noopener noreferrer">View SensorGuard README &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-heading">
+      <div class="container">
+        <span class="eyebrow">
+          <svg class="eyebrow-dots" viewBox="0 0 34 14" aria-hidden="true">
+            <circle cx="7" cy="7" r="6" fill="currentColor"/>
+            <path d="M16 1a6 6 0 0 1 0 12z" fill="#FEA00A"/>
+            <path d="M24 1a6 6 0 0 1 0 12z" fill="#FFB432"/>
+          </svg>
+          <span>Collaboration</span>
+        </span>
+        <h2 class="cta-band-title" id="cta-heading">Discussing Data Pipelines &amp; <span class="accent-span">Provenance?</span><svg class="sprout-mark" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 16c1-4 3-7 6-9-1 4-3 7-6 9zm5 2c3-2 7-4 10-4-3 3-6 4-10 4zm-4-7c0-3 1-6 3-8 0 3 0 6-3 8z"/></svg></h2>
+        <a class="split-cta" href="../../contact/">
+          <span class="split-cta-label">Contact via Profiles</span>
+          <span class="split-cta-circle" aria-hidden="true">&#8594;</span>
+        </a>
+        <div class="cta-chips-pile" aria-label="Data engineering topics">
+          <span class="pile-chip is-amber" style="--tilt: -6deg;">Data Engineering</span>
+          <span class="pile-chip is-dark" style="--tilt: 4deg;">Provenance</span>
+          <span class="pile-chip is-amber" style="--tilt: -3deg;">OpenAQ Replay</span>
+          <span class="pile-chip is-dark" style="--tilt: 5deg;">Chronological Splits</span>
+          <span class="pile-chip is-amber" style="--tilt: -4deg;">FastAPI &amp; CLI</span>
+          <span class="pile-chip is-dark" style="--tilt: 3deg;">Freshness Rules</span>
+          <span class="pile-chip is-amber" style="--tilt: -5deg;">Conflict Queues</span>
+          <span class="pile-chip is-dark" style="--tilt: 4deg;">LingaaSys</span>
+          <span class="pile-chip is-amber" style="--tilt: -2deg;">ML Reliability</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-light" id="contact">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">
+            <svg class="eyebrow-dots" viewBox="0 0 34 14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="currentColor"/><path d="M16 1a6 6 0 0 1 0 12z" fill="#FEA00A"/><path d="M24 1a6 6 0 0 1 0 12z" fill="#FFB432"/></svg>
+            <span>Contact</span>
+          </span>
+          <h2 class="section-title">Let’s Connect for <span class="accent-span">AI Projects</span><svg class="sprout-mark" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 16c1-4 3-7 6-9-1 4-3 7-6 9zm5 2c3-2 7-4 10-4-3 3-6 4-10 4zm-4-7c0-3 1-6 3-8 0 3 0 6-3 8z"/></svg></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-channels-card">
+            <h3>Verified Public Profiles</h3>
+            <p>For questions about a project, its evaluation setup, or research and AI engineering internship opportunities, connect directly through my verified profiles below.</p>
+            <div class="channel-list">
+              <a class="channel-tile" href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="channel-name">LinkedIn</div>
+                  <div class="channel-handle">dinesh-s-j-780340285</div>
+                </div>
+                <span class="circle-arrow-btn" aria-hidden="true">&#8599;</span>
+              </a>
+              <a class="channel-tile" href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="channel-name">GitHub</div>
+                  <div class="channel-handle">@Dinesh0401</div>
+                </div>
+                <span class="circle-arrow-btn" aria-hidden="true">&#8599;</span>
+              </a>
+              <a class="channel-tile" href="https://medium.com/@dineshsj" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="channel-name">Medium</div>
+                  <div class="channel-handle">@dineshsj</div>
+                </div>
+                <span class="circle-arrow-btn" aria-hidden="true">&#8599;</span>
+              </a>
+              <a class="channel-tile" href="../../projects/">
+                <div>
+                  <div class="channel-name">Case Studies</div>
+                  <div class="channel-handle">Inspect repos &amp; limits</div>
+                </div>
+                <span class="circle-arrow-btn" aria-hidden="true">&#8594;</span>
+              </a>
+            </div>
+            <div class="contact-note-box">
+              <strong>Direct intake status:</strong> The web contact form and public email address are intentionally hidden in this draft until a verified delivery destination is added. Use LinkedIn or GitHub in the meantime.
+            </div>
+          </div>
+
+          <div class="contact-sidebar">
+            <div class="contact-info-dark">
+              <div>
+                <h3>Academic Focus</h3>
+                <p>B.Tech, Computer Science and Business Systems</p>
+                <p>Knowledge Institute of Technology &middot; Expected graduation 2027</p>
+              </div>
+              <div>
+                <h3>Collaboration Topics</h3>
+                <p>LLM evaluation, time-series forecast uncertainty, computer vision review workflows, and data engineering.</p>
+              </div>
+              <div>
+                <h3>Public Profiles</h3>
+                <p><a href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer">github.com/Dinesh0401</a></p>
+                <p><a href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer">linkedin.com/in/dinesh-s-j-780340285</a></p>
+              </div>
+            </div>
+            <div class="contact-social-amber">
+              <h3>Stay Connected</h3>
+              <div class="social-circle-row">
+                <a class="social-circle" href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GH</a>
+                <a class="social-circle" href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">in</a>
+                <a class="social-circle" href="https://medium.com/@dineshsj" target="_blank" rel="noopener noreferrer" aria-label="Medium profile">M</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="topic-strip" aria-hidden="true">
+      <div class="topic-track">
+        <span class="topic-item">LLM Evaluation</span>
+        <span class="topic-star">&#10022;</span>
+        <span class="topic-item">Time-Series Forecasting</span>
+        <span class="topic-star">&#10022;</span>
+        <span class="topic-item">Computer Vision</span>
+        <span class="topic-star">&#10022;</span>
+        <span class="topic-item">Data Engineering</span>
+        <span class="topic-star">&#10022;</span>
+        <span class="topic-item">ML Reliability</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <h2 class="footer-top-heading">Let’s <span class="accent-span">Connect</span> there</h2>
+        <a class="split-cta" href="../../contact/">
+          <span class="split-cta-label">Contact Me</span>
+          <span class="split-cta-circle" aria-hidden="true">&#8594;</span>
+        </a>
+      </div>
+
+      <div class="footer-cols">
+        <div>
+          <a class="brand" href="../../index.html" style="color: var(--text-primary); padding: 0;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5h10l-4 6H4l4-6zm2 8h10l-4 6H6l4-6z"/></svg>
+            </span>
+            <span>Dinesh<span class="brand-dot">.</span></span>
+          </a>
+          <p style="margin-top: 14px; color: var(--text-secondary); font-size: 0.94rem;">
+            AI engineering student exploring machine learning reliability, LLM evaluation, time-series forecasting, and computer vision.
+          </p>
+          <div class="footer-socials">
+            <a class="footer-social-btn" href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GH</a>
+            <a class="footer-social-btn" href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">in</a>
+            <a class="footer-social-btn" href="https://medium.com/@dineshsj" target="_blank" rel="noopener noreferrer" aria-label="Medium profile">M</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Navigation</div>
+          <ul class="footer-list">
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="../../expertise/">Expertise</a></li>
+            <li><a href="../../projects/">Projects</a></li>
+            <li><a href="../../writing/">Writing</a></li>
+            <li><a href="../../about/">About</a></li>
+            <li><a href="../../faq/">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Verified Profiles</div>
+          <ul class="footer-list">
+            <li><a href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer">GitHub &middot; @Dinesh0401</a></li>
+            <li><a href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer">LinkedIn &middot; Dinesh S J</a></li>
+            <li><a href="https://medium.com/@dineshsj" target="_blank" rel="noopener noreferrer">Medium &middot; @dineshsj</a></li>
+            <li><a href="../../contact/">Contact Channels</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Project Evidence</div>
+          <ul class="footer-list">
+            <li><a href="../../projects/sensorguard-ai/">SensorGuard AI</a></li>
+            <li><a href="../../projects/access-obstacle-atlas/">Access Obstacle Atlas</a></li>
+            <li><a href="../../projects/banking77-intent-evaluation/">Banking77 Evaluation</a></li>
+            <li><a href="../../expertise/llm-evaluation/">LLM Evaluation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <div class="container footer-legal-inner">
+        <p>Copyright &copy; 2026 <span class="footer-legal-brand">Dinesh S J</span>. Built from verified project documentation.</p>
+        <p>Expected graduation &middot; 2027</p>
+      </div>
+    </div>
+  </footer>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

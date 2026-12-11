@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQs | Dinesh S J — AI Engineering Portfolio</title>
+  <meta name="description" content="Frequently asked questions about Dinesh S J’s public repositories, reproducing the SensorGuard AI benchmark, Banking77 exact-match evaluation, synthetic data limits, and collaboration." />
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('dinesh-portfolio-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="header-wrap">
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5h10l-4 6H4l4-6zm2 8h10l-4 6H6l4-6z"/>
+          </svg>
+        </span>
+        <span>Dinesh<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Site sections">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link" href="../expertise/">Expertise</a>
+        <a class="nav-link" href="../projects/">Projects</a>
+        <a class="nav-link" href="../writing/">Writing</a>
+        <a class="nav-link" href="../about/">About</a>
+        <a class="nav-link is-active" href="../faq/" aria-current="page">FAQs</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+          <span data-theme-icon>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </span>
+        </button>
+        <a class="nav-cta" href="../contact/">Let’s Talk</a>
+      </div>
+
+      <button class="mobile-menu-btn" type="button" data-mobile-open aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+    </header>
+  </div>
+
+  <div class="mobile-drawer" id="mobile-nav-drawer" data-mobile-drawer hidden role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5h10l-4 6H4l4-6zm2 8h10l-4 6H6l4-6z"/></svg>
+          </span>
+          <span>Dinesh<span class="brand-dot">.</span></span>
+        </a>
+        <button class="mobile-close-btn" type="button" data-mobile-close aria-label="Close navigation menu">&times;</button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Mobile site sections">
+        <a class="mobile-nav-link" href="../index.html">Home</a>
+        <a class="mobile-nav-link" href="../expertise/">Expertise</a>
+        <a class="mobile-nav-link" href="../projects/">Projects</a>
+        <a class="mobile-nav-link" href="../writing/">Writing</a>
+        <a class="mobile-nav-link" href="../about/">About</a>
+        <a class="mobile-nav-link is-active" href="../faq/" aria-current="page">FAQs</a>
+        <a class="mobile-nav-link" href="../contact/">Contact</a>
+      </nav>
+      <div class="mobile-drawer-actions">
+        <button class="mobile-theme-btn" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+          <span data-theme-icon></span>
+          <span data-theme-label>Dark Theme</span>
+        </button>
+        <a class="faq-amber-btn" href="../contact/">Connect via Profiles</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="masthead">
+      <div class="container">
+        <h1 class="masthead-title">FAQs</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span class="breadcrumb-current" aria-current="page">FAQs</span>
+        </nav>
+      </div>
+    </section>
+
+    <div class="topic-strip" aria-label="AI engineering focus areas">
+      <div class="topic-track">
+        <span class="topic-item">LLM Evaluation</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Time-Series Forecasting</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Computer Vision</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Data Engineering</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">ML Reliability</span>
+      </div>
+    </div>
+
+    <section class="band-light">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">
+            <svg class="eyebrow-dots" viewBox="0 0 34 14" aria-hidden="true">
+              <circle cx="7" cy="7" r="6" fill="currentColor"/>
+              <path d="M16 1a6 6 0 0 1 0 12z" fill="#FEA00A"/>
+              <path d="M24 1a6 6 0 0 1 0 12z" fill="#FFB432"/>
+            </svg>
+            <span>FAQs</span>
+          </span>
+          <h2 class="section-title">Question? <span class="accent-span">Look here.</span></h2>
+        </div>
+
+        <div class="faq-layout">
+          <div class="faq-side-col">
+            <div class="faq-tabs" data-faq-tabs role="tablist" aria-label="FAQ topics">
+              <button type="button" class="faq-tab-btn is-active" data-faq-tab="all" role="tab" aria-selected="true">All Topics</button>
+              <button type="button" class="faq-tab-btn" data-faq-tab="projects" role="tab" aria-selected="false">Projects &amp; Code</button>
+              <button type="button" class="faq-tab-btn" data-faq-tab="evaluation" role="tab" aria-selected="false">Evaluation &amp; Data</button>
+              <button type="button" class="faq-tab-btn" data-faq-tab="collaboration" role="tab" aria-selected="false">Collaboration</button>
+            </div>
+
+            <aside class="faq-support-card" aria-label="Direct contact prompt">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <circle cx="24" cy="24" r="23" fill="#FEA00A" fill-opacity="0.14" stroke="#FEA00A" stroke-width="1.5"/>
+                <path d="M15 18.5C15 16.57 16.57 15 18.5 15H29.5C31.43 15 33 16.57 33 18.5V26.5C33 28.43 31.43 30 29.5 30H22L16.5 34V30H18.5C16.57 30 15 28.43 15 26.5V18.5Z" stroke="#FEA00A" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="20.5" cy="22.5" r="1.25" fill="#FEA00A"/>
+                <circle cx="24" cy="22.5" r="1.25" fill="#FEA00A"/>
+                <circle cx="27.5" cy="22.5" r="1.25" fill="#FEA00A"/>
+              </svg>
+              <h3 style="color: #FFFFFF; font-size: 1.25rem;">Need More Context?</h3>
+              <p>For questions about an experiment setup or internship collaboration, message me via LinkedIn or review my public channels.</p>
+              <a class="faq-amber-btn" href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer">Connect on LinkedIn &nearr;</a>
+              <a href="../contact/" style="color: #FEA00A; font-weight: 600; font-size: 0.92rem;">Contact Channels &rarr;</a>
+            </aside>
+          </div>
+
+          <div class="faq-list" data-faq-group>
+            <div class="faq-item is-open" data-faq-item data-faq-category="projects">
+              <button class="faq-trigger" type="button" data-faq-trigger aria-expanded="true" aria-controls="faq-ans-1" id="faq-q-1">
+                <span>Where can I find the code and experiment setups?</span>
+                <span class="faq-toggle-icon" data-faq-symbol aria-hidden="true">&minus;</span>
+              </button>
+              <div class="faq-answer" id="faq-ans-1" data-faq-answer role="region" aria-labelledby="faq-q-1">
+                Each case study links directly to its public GitHub repository, which includes setup notes and evaluation details. You can inspect
+                <a href="../projects/sensorguard-ai/" style="color: inherit; font-weight: 700;">SensorGuard AI</a>,
+                <a href="../projects/access-obstacle-atlas/" style="color: inherit; font-weight: 700;">Access Obstacle Atlas</a>, and
+                <a href="../projects/banking77-intent-evaluation/" style="color: inherit; font-weight: 700;">Banking77 Intent Evaluation</a>.
+              </div>
+            </div>
+
+            <div class="faq-item" data-faq-item data-faq-category="projects evaluation">
+              <button class="faq-trigger" type="button" data-faq-trigger aria-expanded="false" aria-controls="faq-ans-2" id="faq-q-2">
+                <span>Can I reproduce the SensorGuard AI benchmark locally?</span>
+                <span class="faq-toggle-icon" data-faq-symbol aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-ans-2" data-faq-answer hidden role="region" aria-labelledby="faq-q-2">
+                Yes. The repository includes a seeded synthetic experiment that generates hourly PM2.5-like readings, applies four simulated outage patterns, and computes split-conformal intervals targeting 90% nominal coverage with publish, caution, and abstain states. The historical OpenAQ replay workflow requires provider access. See the
+                <a href="https://github.com/Dinesh0401/SensorGuard-AI#readme" target="_blank" rel="noopener noreferrer" style="color: inherit; font-weight: 700;">SensorGuard AI setup instructions &nearr;</a>.
+              </div>
+            </div>
+
+            <div class="faq-item" data-faq-item data-faq-category="evaluation">
+              <button class="faq-trigger" type="button" data-faq-trigger aria-expanded="false" aria-controls="faq-ans-3" id="faq-q-3">
+                <span>What does the Banking77 score measure?</span>
+                <span class="faq-toggle-icon" data-faq-symbol aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-ans-3" data-faq-answer hidden role="region" aria-labelledby="faq-q-3">
+                It measures the percentage of 500 sampled queries for which a model’s single returned label matches the reference label exactly using zero-shot prompt-only inference across all 77 banking intents. The repository reports 62.0% exact-match accuracy for GPT-5.2 and 60.4% for GPT-5-Mini on that subset; cross-dataset generalization and few-shot comparisons remain future work. Inspect the
+                <a href="https://github.com/Dinesh0401/Zero-Shot-Intent-Classification-on-Banking77#readme" target="_blank" rel="noopener noreferrer" style="color: inherit; font-weight: 700;">Banking77 evaluation repository &nearr;</a>.
+              </div>
+            </div>
+
+            <div class="faq-item" data-faq-item data-faq-category="evaluation projects">
+              <button class="faq-trigger" type="button" data-faq-trigger aria-expanded="false" aria-controls="faq-ans-4" id="faq-q-4">
+                <span>Which results use synthetic data, and what limits are documented?</span>
+                <span class="faq-toggle-icon" data-faq-symbol aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-ans-4" data-faq-answer hidden role="region" aria-labelledby="faq-q-4">
+                SensorGuard AI’s runnable benchmark uses seeded synthetic readings while real-world forecast validation remains future work. Access Obstacle Atlas includes a seeded synthetic patch-CNN experiment where reliability-aware training recovered 19 of 38 obstructions compared with 9 for majority-label training (with zero false positives on 212 negative patches), while a separate synthetic localization test scored 0.000 average precision at IoU 0.5 and field validation on photographed streets remains open.
+              </div>
+            </div>
+
+            <div class="faq-item" data-faq-item data-faq-category="projects evaluation">
+              <button class="faq-trigger" type="button" data-faq-trigger aria-expanded="false" aria-controls="faq-ans-5" id="faq-q-5">
+                <span>How do model proposals and human reviews work in Access Obstacle Atlas?</span>
+                <span class="faq-toggle-icon" data-faq-symbol aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-ans-5" data-faq-answer hidden role="region" aria-labelledby="faq-q-5">
+                The browser demo runs a COCO-trained SSDLite MobileNet v2 object detector with TensorFlow.js in a worker to propose candidate regions, while human reviewers inspect the surrounding scene to mark access impacts locally. A separate Python and Streamlit service provides shared review and a reviewer conflict queue. See the
+                <a href="../projects/access-obstacle-atlas/" style="color: inherit; font-weight: 700;">Access Obstacle Atlas case study</a>.
+              </div>
+            </div>
+
+            <div class="faq-item" data-faq-item data-faq-category="collaboration">
+              <button class="faq-trigger" type="button" data-faq-trigger aria-expanded="false" aria-controls="faq-ans-6" id="faq-q-6">
+                <span>How can I reach out regarding internships, code, or evaluation discussions?</span>
+                <span class="faq-toggle-icon" data-faq-symbol aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-ans-6" data-faq-answer hidden role="region" aria-labelledby="faq-q-6">
+                Connect directly on
+                <a href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer" style="color: inherit; font-weight: 700;">LinkedIn &nearr;</a>
+                or explore repositories via
+                <a href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer" style="color: inherit; font-weight: 700;">GitHub &nearr;</a>.
+                The web contact form, direct email, and résumé download remain hidden in this draft until verified endpoints are supplied. Visit the
+                <a href="../contact/" style="color: inherit; font-weight: 700;">Contact page</a> for all verified channels.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="topic-strip" aria-label="AI engineering focus areas">
+      <div class="topic-track">
+        <span class="topic-item">LLM Evaluation</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Time-Series Forecasting</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Computer Vision</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Data Engineering</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">ML Reliability</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <h2 class="footer-top-heading">Let’s <span class="accent-span">Connect</span> there</h2>
+        <a class="split-cta" href="../contact/">
+          <span class="split-cta-label">Contact Me</span>
+          <span class="split-cta-circle" aria-hidden="true">&#8594;</span>
+        </a>
+      </div>
+
+      <div class="footer-cols">
+        <div>
+          <a class="brand" href="../index.html" style="color: var(--text-primary); padding: 0;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5h10l-4 6H4l4-6zm2 8h10l-4 6H6l4-6z"/></svg>
+            </span>
+            <span>Dinesh<span class="brand-dot">.</span></span>
+          </a>
+          <p style="margin-top: 14px; color: var(--text-secondary); font-size: 0.94rem;">
+            AI engineering student exploring machine learning reliability, LLM evaluation, time-series forecasting, and computer vision.
+          </p>
+          <div class="footer-socials">
+            <a class="footer-social-btn" href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GH</a>
+            <a class="footer-social-btn" href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">in</a>
+            <a class="footer-social-btn" href="https://medium.com/@dineshsj" target="_blank" rel="noopener noreferrer" aria-label="Medium profile">M</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Navigation</div>
+          <ul class="footer-list">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../expertise/">Expertise</a></li>
+            <li><a href="../projects/">Projects</a></li>
+            <li><a href="../writing/">Writing</a></li>
+            <li><a href="../about/">About</a></li>
+            <li><a href="../faq/">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Verified Profiles</div>
+          <ul class="footer-list">
+            <li><a href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer">GitHub &middot; @Dinesh0401</a></li>
+            <li><a href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer">LinkedIn &middot; Dinesh S J</a></li>
+            <li><a href="https://medium.com/@dineshsj" target="_blank" rel="noopener noreferrer">Medium &middot; @dineshsj</a></li>
+            <li><a href="../contact/">Contact Channels</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Project Evidence</div>
+          <ul class="footer-list">
+            <li><a href="../projects/sensorguard-ai/">SensorGuard AI</a></li>
+            <li><a href="../projects/access-obstacle-atlas/">Access Obstacle Atlas</a></li>
+            <li><a href="../projects/banking77-intent-evaluation/">Banking77 Evaluation</a></li>
+            <li><a href="../expertise/llm-evaluation/">LLM Evaluation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <div class="container footer-legal-inner">
+        <p>Copyright &copy; 2026 <span class="footer-legal-brand">Dinesh S J</span>. Built from verified project documentation.</p>
+        <p>Expected graduation &middot; 2027</p>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

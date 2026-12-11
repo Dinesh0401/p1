@@ -1,0 +1,15 @@
+# Visual specification
+
+| Element | Implementation guidance |
+|---|---|
+| Canvas | The primary background is a warm ivory with subtle texture and very faint grid lines in the hero. Original PNG 150337 contains large areas of #F4F3E8 and #F3F2E7. Use #F4F3E8 as the base and keep texture quiet enough for body text. |
+| Dark bands | Use sampled espresso #1A120A for navigation, About, featured projects, FAQ and section dividers. Cards step up to #261E15 as in 150531. Use white or near-white type on these surfaces. |
+| Accent | Sampled amber #FEA00A appears in CTAs, arrow circles, portrait panels, chips, stars and selected words in headings. Use espresso text on filled amber buttons. On ivory, check text contrast and darken amber where required. |
+| Dark theme | 145425, 145433 and 151535 show charcoal surfaces, pale text and the same amber identity. Large background areas in 151535 sample around #111111 and #1E1E1E. Preserve image crops, hierarchy and spacing between themes. |
+| Type | Match the wide geometric sans headings, bold single-line name, mixed dark/amber phrases, and softer regular body copy. Typeface identification is uncertain. Start with a metric comparison of a geometric sans such as Bricolage Grotesque for headings and DM Sans for body. Match letter widths and line breaks at equal viewport scale. |
+| Desktop layout | In 150337 the navigation spans roughly 83% of the capture and sits about 3% below the top. Main section content generally shares an inset on both sides. Keep the hero centered, let decorative bands run edge to edge and use narrower columns for reading-intensive pages. Frame dimensions are capture pixels, not CSS pixels. |
+| Spacing and rules | Preserve the visible rhythm of eyebrow, short gap, heading, larger gap, then cards. Use a thin amber rule at key light/dark boundaries. Avoid heavy shadows. Keep side-by-side items aligned at their text edges. |
+| Shapes | The header and segmented CTA are true capsules. Cards, open accordion rows and image masks repeatedly have a short diagonal corner cut. Use a consistent clipped-corner shape without clipping focus outlines. Tool tiles are compact, white and paired with a thin accent rule. |
+| Controls | Active nav has an amber underline. Arrows sit in circular end caps. Accordion controls sit at the far right. Small tags use dark or amber fills. Preserve the relationship between label and icon at every width. |
+| Artwork | Anchor the portrait at the bottom of the hero, with the face centered and clear of buttons. Use separate images for the hero, project captures, and optional article covers. Screenshots of template devices are guides to framing. Use the owner’s real project UI, plots or diagrams inside those frames. |
+| Responsive and motion | Break at content collisions. First collapse the nav, then stack side columns and cards while keeping each image next to its caption. Let heading text wrap naturally. Use short disclosure transitions if helpful. The static frames establish no scroll speed, marquee direction or video content. |

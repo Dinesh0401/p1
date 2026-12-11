@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Access Obstacle Atlas illustrated curb ramp showing detector proposal and human reviewer region overlays">
+  <rect width="800" height="500" fill="#F4F3E8"/>
+  <!-- Illustrated sidewalk & curb ramp scene -->
+  <rect x="32" y="32" width="736" height="436" rx="18" fill="#E9E5D6" stroke="#1A120A" stroke-opacity="0.16"/>
+  <!-- Roadway & Sidewalk planes -->
+  <polygon points="32,330 768,260 768,468 32,468" fill="#2A241E"/>
+  <polygon points="32,200 768,145 768,265 32,332" fill="#D5D0BE"/>
+  <!-- Curb ramp cut -->
+  <polygon points="270,295 450,278 465,332 255,350" fill="#FEA00A" fill-opacity="0.35" stroke="#945100" stroke-width="2"/>
+  <text x="360" y="320" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#1A120A">CURB RAMP ENTRY</text>
+
+  <!-- Stylized parked scooter obstacle -->
+  <rect x="330" y="198" width="120" height="108" rx="14" fill="#1A120A"/>
+  <circle cx="356" cy="296" r="14" fill="#FEA00A"/>
+  <circle cx="424" cy="296" r="14" fill="#FEA00A"/>
+  <rect x="382" y="176" width="14" height="72" rx="6" fill="#FEA00A"/>
+  <text x="390" y="246" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">SCOOTER</text>
+
+  <!-- Overlay 1: Detector Proposal Box (dashed amber) -->
+  <rect x="314" y="164" width="154" height="154" rx="8" fill="none" stroke="#FEA00A" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="314" y="136" width="212" height="24" rx="12" fill="#FEA00A"/>
+  <text x="420" y="152" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="11" font-weight="800" fill="#1A120A">Detector: SSDLite MobileNet v2</text>
+
+  <!-- Overlay 2: Human Reviewer Access Impact Region (solid espresso) -->
+  <rect x="242" y="150" width="242" height="214" rx="10" fill="none" stroke="#1A120A" stroke-width="3"/>
+  <rect x="242" y="372" width="234" height="26" rx="13" fill="#1A120A"/>
+  <text x="359" y="389" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Reviewer Region: Access Blocked</text>
+
+  <!-- Conflict Queue Panel at Top Right -->
+  <rect x="524" y="54" width="222" height="128" rx="14" fill="#1A120A"/>
+  <text x="542" y="82" font-family="'Bricolage Grotesque', sans-serif" font-size="15" font-weight="700" fill="#FEA00A">Reviewer Conflict Queue</text>
+  <text x="542" y="108" font-family="'DM Sans', sans-serif" font-size="12" fill="#F4F3E8">• Reviewer A: Blocked ramp</text>
+  <text x="542" y="130" font-family="'DM Sans', sans-serif" font-size="12" fill="#F4F3E8">• Reviewer B: Partial passable</text>
+  <text x="542" y="156" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#FEA00A">→ Adjudication Preserved</text>
+</svg>

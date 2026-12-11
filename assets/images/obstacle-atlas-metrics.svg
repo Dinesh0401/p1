@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="Access Obstacle Atlas synthetic patch CNN experiment results chart">
+  <rect width="720" height="420" fill="#18120D"/>
+  <text x="44" y="54" font-family="'Bricolage Grotesque', 'Segoe UI', sans-serif" font-size="21" font-weight="800" fill="#FFFFFF">Synthetic Patch-CNN Experiment (250 Test Patches)</text>
+  <text x="44" y="80" font-family="'DM Sans', sans-serif" font-size="14" fill="#C5BEB4">38 positive obstruction patches · 212 negative patches · Seeded synthetic run</text>
+
+  <!-- Bar 1: Baseline -->
+  <text x="44" y="140" font-family="'DM Sans', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Majority-Label Baseline</text>
+  <rect x="44" y="156" width="520" height="36" rx="18" fill="#261E15" stroke="#3D3125"/>
+  <rect x="44" y="156" width="123" height="36" rx="18" fill="#C5BEB4"/>
+  <text x="582" y="180" font-family="'Bricolage Grotesque', sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">9 / 38 (0 FP)</text>
+
+  <!-- Bar 2: Reliability-Aware -->
+  <text x="44" y="232" font-family="'DM Sans', sans-serif" font-size="15" font-weight="700" fill="#FEA00A">Reviewer-Reliability Training</text>
+  <rect x="44" y="248" width="520" height="36" rx="18" fill="#261E15" stroke="#3D3125"/>
+  <rect x="44" y="248" width="260" height="36" rx="18" fill="#FEA00A"/>
+  <text x="582" y="272" font-family="'Bricolage Grotesque', sans-serif" font-size="17" font-weight="800" fill="#FEA00A">19 / 38 (0 FP)</text>
+
+  <!-- Explicit Limitation Callout Box -->
+  <rect x="44" y="318" width="632" height="72" rx="12" fill="#261E15" stroke="#FEA00A" stroke-width="1.5"/>
+  <text x="64" y="346" font-family="'DM Sans', sans-serif" font-size="13" font-weight="700" fill="#FEA00A">Paired Localization Scope Note (Must Read Together):</text>
+  <text x="64" y="370" font-family="'DM Sans', sans-serif" font-size="13" fill="#F4F3E8">On a separate synthetic localization test, average precision was 0.000 at IoU 0.5. Field validation remains open.</text>
+</svg>

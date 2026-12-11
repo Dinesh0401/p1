@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Banking77 zero-shot LLM intent classification comparison">
+  <rect width="800" height="500" fill="#18120D"/>
+  <text x="48" y="60" font-family="'Bricolage Grotesque', 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Zero-Shot Intent Classification on Banking77</text>
+  <text x="48" y="90" font-family="'DM Sans', sans-serif" font-size="15" fill="#C5BEB4">Prompt-only inference across all 77 intents · Fixed 500-query evaluation subset · Exact-match accuracy</text>
+
+  <!-- Pipeline Pills -->
+  <rect x="48" y="122" width="160" height="56" rx="12" fill="#261E15" stroke="#FEA00A"/>
+  <text x="128" y="148" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#FEA00A">SYSTEM PROMPT</text>
+  <text x="128" y="167" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">All 77 Labels</text>
+
+  <text x="226" y="156" font-family="'DM Sans', sans-serif" font-size="20" font-weight="700" fill="#FEA00A">→</text>
+
+  <rect x="252" y="122" width="180" height="56" rx="12" fill="#261E15" stroke="#3D3125"/>
+  <text x="342" y="148" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#C5BEB4">USER PROMPT</text>
+  <text x="342" y="167" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">1 Query (×500)</text>
+
+  <text x="450" y="156" font-family="'DM Sans', sans-serif" font-size="20" font-weight="700" fill="#FEA00A">→</text>
+
+  <rect x="476" y="122" width="276" height="56" rx="12" fill="#FEA00A"/>
+  <text x="614" y="148" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="12" font-weight="800" fill="#1A120A">EXACT-MATCH SCORER</text>
+  <text x="614" y="167" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="13" font-weight="700" fill="#1A120A">Predicted == Reference Intent</text>
+
+  <!-- Result Bars -->
+  <rect x="48" y="214" width="704" height="236" rx="16" fill="#261E15" stroke="#3D3125"/>
+  <text x="76" y="254" font-family="'Bricolage Grotesque', sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Repository-Reported Exact-Match Accuracy (n = 500)</text>
+
+  <text x="76" y="302" font-family="'DM Sans', sans-serif" font-size="16" font-weight="700" fill="#FEA00A">GPT-5.2</text>
+  <rect x="190" y="280" width="430" height="32" rx="16" fill="#18120D"/>
+  <rect x="190" y="280" width="267" height="32" rx="16" fill="#FEA00A"/>
+  <text x="640" y="302" font-family="'Bricolage Grotesque', sans-serif" font-size="18" font-weight="800" fill="#FEA00A">62.0%</text>
+
+  <text x="76" y="362" font-family="'DM Sans', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">GPT-5-Mini</text>
+  <rect x="190" y="340" width="430" height="32" rx="16" fill="#18120D"/>
+  <rect x="190" y="340" width="260" height="32" rx="16" fill="#F4F3E8"/>
+  <text x="640" y="362" font-family="'Bricolage Grotesque', sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">60.4%</text>
+
+  <text x="76" y="420" font-family="'DM Sans', sans-serif" font-size="12" fill="#C5BEB4">Zero-shot prompt-only evaluation without fine-tuning. Cross-dataset &amp; few-shot error analysis remain future work.</text>
+</svg>

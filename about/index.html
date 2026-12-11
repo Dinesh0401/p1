@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me | Dinesh S J — AI Engineering Portfolio</title>
+  <meta name="description" content="About Dinesh S J — B.Tech student in Computer Science and Business Systems at Knowledge Institute of Technology (expected graduation 2027), focusing on machine learning reliability, LLM evaluation, time-series forecasting, and computer vision." />
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('dinesh-portfolio-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="header-wrap">
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5h10l-4 6H4l4-6zm2 8h10l-4 6H6l4-6z"/>
+          </svg>
+        </span>
+        <span>Dinesh<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Site sections">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link" href="../expertise/">Expertise</a>
+        <a class="nav-link" href="../projects/">Projects</a>
+        <a class="nav-link" href="../writing/">Writing</a>
+        <a class="nav-link is-active" href="../about/" aria-current="page">About</a>
+        <a class="nav-link" href="../faq/">FAQs</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+          <span data-theme-icon>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </span>
+        </button>
+        <a class="nav-cta" href="../contact/">Let’s Talk</a>
+      </div>
+
+      <button class="mobile-menu-btn" type="button" data-mobile-open aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+    </header>
+  </div>
+
+  <div class="mobile-drawer" id="mobile-nav-drawer" data-mobile-drawer hidden role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5h10l-4 6H4l4-6zm2 8h10l-4 6H6l4-6z"/></svg>
+          </span>
+          <span>Dinesh<span class="brand-dot">.</span></span>
+        </a>
+        <button class="mobile-close-btn" type="button" data-mobile-close aria-label="Close navigation menu">&times;</button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Mobile site sections">
+        <a class="mobile-nav-link" href="../index.html">Home</a>
+        <a class="mobile-nav-link" href="../expertise/">Expertise</a>
+        <a class="mobile-nav-link" href="../projects/">Projects</a>
+        <a class="mobile-nav-link" href="../writing/">Writing</a>
+        <a class="mobile-nav-link is-active" href="../about/" aria-current="page">About</a>
+        <a class="mobile-nav-link" href="../faq/">FAQs</a>
+        <a class="mobile-nav-link" href="../contact/">Contact</a>
+      </nav>
+      <div class="mobile-drawer-actions">
+        <button class="mobile-theme-btn" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+          <span data-theme-icon></span>
+          <span data-theme-label>Dark Theme</span>
+        </button>
+        <a class="faq-amber-btn" href="../contact/">Connect via Profiles</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="masthead">
+      <div class="container">
+        <h1 class="masthead-title">About Me</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span class="breadcrumb-current" aria-current="page">About</span>
+        </nav>
+      </div>
+    </section>
+
+    <div class="topic-strip" aria-label="AI engineering focus areas">
+      <div class="topic-track">
+        <span class="topic-item">LLM Evaluation</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Time-Series Forecasting</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Computer Vision</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Data Engineering</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">ML Reliability</span>
+      </div>
+    </div>
+
+    <section class="band-light">
+      <div class="container">
+        <figure class="detail-hero-media">
+          <img
+            src="../assets/images/about-workstation.svg"
+            width="960"
+            height="440"
+            alt="Engineering workflow schematic covering question and baseline, evaluation setup across Banking77, SensorGuard AI, and Access Obstacle Atlas, and documented limits; approved workstation photograph still pending."
+          />
+          <figcaption class="detail-hero-caption">Engineering workflow schematic &middot; Approved workstation still pending</figcaption>
+        </figure>
+
+        <div class="vision-grid">
+          <article class="vision-card">
+            <div class="vision-card-head">
+              <span class="vision-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+                </svg>
+              </span>
+              <h2 style="font-size: 1.35rem; font-weight: 800;">What I Investigate</h2>
+            </div>
+            <p style="color: var(--text-secondary); margin-bottom: 14px;">
+              How missing observations, ambiguous labels and evaluation choices affect a model’s behavior.
+            </p>
+            <a class="text-link" href="../projects/sensorguard-ai/">Examine SensorGuard AI &rarr;</a>
+          </article>
+
+          <article class="vision-card">
+            <div class="vision-card-head">
+              <span class="vision-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                </svg>
+              </span>
+              <h2 style="font-size: 1.35rem; font-weight: 800;">How I Explore It</h2>
+            </div>
+            <p style="color: var(--text-secondary); margin-bottom: 14px;">
+              Compare a simple baseline, document the evaluation setup and show where the result holds.
+            </p>
+            <a class="text-link" href="../projects/banking77-intent-evaluation/">Inspect Banking77 Evaluation &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-dark">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <div class="about-amber-frame">
+              <img
+                src="../assets/images/portrait-placeholder.svg"
+                width="440"
+                height="480"
+                alt="Placeholder portrait graphic for Dinesh S J while an approved photograph is pending"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-floating-tags" aria-label="Core technical focus tags">
+              <span class="pill-dark">LLM Evaluation</span>
+              <span class="pill-amber">ML Reliability</span>
+              <span class="pill-dark">Time Series</span>
+              <span class="pill-amber">Computer Vision</span>
+            </div>
+          </div>
+
+          <div class="about-copy-col">
+            <span class="eyebrow">
+              <svg class="eyebrow-dots" viewBox="0 0 34 14" aria-hidden="true">
+                <circle cx="7" cy="7" r="6" fill="currentColor"/>
+                <path d="M16 1a6 6 0 0 1 0 12z" fill="#FEA00A"/>
+                <path d="M24 1a6 6 0 0 1 0 12z" fill="#FFB432"/>
+              </svg>
+              <span>About Me</span>
+            </span>
+            <h2 class="section-title">I’m <span class="accent-span">Dinesh S J</span><svg class="sprout-mark" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 16c1-4 3-7 6-9-1 4-3 7-6 9zm5 2c3-2 7-4 10-4-3 3-6 4-10 4zm-4-7c0-3 1-6 3-8 0 3 0 6-3 8z"/></svg></h2>
+            <p class="section-lead" style="margin-top: 0;">
+              I’m Dinesh S J, a B.Tech student in Computer Science and Business Systems at Knowledge Institute of Technology, with graduation expected in 2027. My focus is AI engineering, from machine learning and deep learning to generative AI and LLM evaluation.
+            </p>
+            <p style="color: var(--text-on-dark-muted);">
+              I’m interested in what happens when a model encounters incomplete data, closely related labels or disagreement between reviewers. My projects explore these questions through air-quality forecasting, banking intent classification and computer vision for sidewalk accessibility. I’ve also worked on data engineering and data platforms at LingaaSys and on LLM evaluation and benchmarking at Zemuria.
+            </p>
+            <div class="about-actions-row">
+              <a class="split-cta" href="../projects/">
+                <span class="split-cta-label">View Projects</span>
+                <span class="split-cta-circle" aria-hidden="true">&#8594;</span>
+              </a>
+              <a class="text-link" href="https://github.com/Dinesh0401/Dinesh0401#readme" target="_blank" rel="noopener noreferrer">Public Profile README &nearr;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-stats-grid" aria-label="Verified academic and project metrics">
+          <div class="stat-item">
+            <div class="stat-value">2027</div>
+            <div class="stat-label">Expected graduation &middot; B.Tech CSBS</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">77</div>
+            <div class="stat-label"><a class="text-link" href="../projects/banking77-intent-evaluation/">Banking intents evaluated</a></div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">500</div>
+            <div class="stat-label"><a class="text-link" href="../projects/banking77-intent-evaluation/">Queries in the comparison</a></div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">3</div>
+            <div class="stat-label"><a class="text-link" href="../projects/">Public case studies with code</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-light">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">
+            <svg class="eyebrow-dots" viewBox="0 0 34 14" aria-hidden="true">
+              <circle cx="7" cy="7" r="6" fill="currentColor"/>
+              <path d="M16 1a6 6 0 0 1 0 12z" fill="#FEA00A"/>
+              <path d="M24 1a6 6 0 0 1 0 12z" fill="#FFB432"/>
+            </svg>
+            <span>Work Process</span>
+          </span>
+          <h2 class="section-title">How I Evaluate <span class="accent-span">ML Systems</span><svg class="sprout-mark" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 16c1-4 3-7 6-9-1 4-3 7-6 9zm5 2c3-2 7-4 10-4-3 3-6 4-10 4zm-4-7c0-3 1-6 3-8 0 3 0 6-3 8z"/></svg></h2>
+          <p class="section-lead">Each project tests how models behave outside ideal conditions and documents where evidence holds or remains unvalidated.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card">
+            <div class="process-card-top">
+              <span class="process-num">01.</span>
+              <span class="process-rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Frame the Failure Mode</h3>
+            <p class="process-desc">Start from a concrete breakdown—missing sensor observations, overlapping banking intents, or sidewalk context lost by bounding boxes.</p>
+          </article>
+
+          <article class="process-card">
+            <div class="process-card-top">
+              <span class="process-num">02.</span>
+              <span class="process-rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Establish a Clear Baseline</h3>
+            <p class="process-desc">Compare persistence forecasts, majority-label aggregation, or prompt-only zero-shot runs before adding model or pipeline complexity.</p>
+          </article>
+
+          <article class="process-card">
+            <div class="process-card-top">
+              <span class="process-num">03.</span>
+              <span class="process-rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Fix Splits &amp; Provenance</h3>
+            <p class="process-desc">Keep chronological splits, seeded synthetic checks, and shared 500-query subsets explicit so numbers stay inspectable.</p>
+          </article>
+
+          <article class="process-card">
+            <div class="process-card-top">
+              <span class="process-num">04.</span>
+              <span class="process-rule" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Report Scope &amp; Limits</h3>
+            <p class="process-desc">Present negative findings—such as zero synthetic IoU 0.5 localization AP or unvalidated field generalization—alongside positive gains.</p>
+          </article>
+        </div>
+
+        <div class="section-header-center" style="margin-top: clamp(52px, 7vw, 84px);">
+          <span class="eyebrow">
+            <svg class="eyebrow-dots" viewBox="0 0 34 14" aria-hidden="true">
+              <circle cx="7" cy="7" r="6" fill="currentColor"/>
+              <path d="M16 1a6 6 0 0 1 0 12z" fill="#FEA00A"/>
+              <path d="M24 1a6 6 0 0 1 0 12z" fill="#FFB432"/>
+            </svg>
+            <span>Education &amp; Work</span>
+          </span>
+          <h2 class="section-title">Academic &amp; <span class="accent-span">Work Journey</span><svg class="sprout-mark" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 16c1-4 3-7 6-9-1 4-3 7-6 9zm5 2c3-2 7-4 10-4-3 3-6 4-10 4zm-4-7c0-3 1-6 3-8 0 3 0 6-3 8z"/></svg></h2>
+        </div>
+
+        <div class="journey-grid">
+          <div class="journey-card">
+            <div class="journey-head">
+              <span class="journey-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </span>
+              <h3 class="journey-heading">Education</h3>
+            </div>
+            <ul class="journey-list">
+              <li class="journey-item">
+                <div>
+                  <div class="journey-org">Knowledge Institute of Technology</div>
+                  <div class="journey-role">B.Tech, Computer Science and Business Systems</div>
+                </div>
+                <span class="journey-pill">Expected &middot; 2027</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="journey-card">
+            <div class="journey-head">
+              <span class="journey-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                </svg>
+              </span>
+              <h3 class="journey-heading">Work Experience</h3>
+            </div>
+            <ul class="journey-list">
+              <li class="journey-item">
+                <div>
+                  <div class="journey-org">LingaaSys</div>
+                  <div class="journey-role">Software Engineer Trainee &middot; Data engineering and data platforms (contributions pending)</div>
+                </div>
+                <span class="journey-pill">Dates pending</span>
+              </li>
+              <li class="journey-item">
+                <div>
+                  <div class="journey-org">Zemuria</div>
+                  <div class="journey-role">GenAI / LLM Engineering Intern &middot; LLM evaluation and benchmarking (contributions pending)</div>
+                </div>
+                <span class="journey-pill">Dates pending</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <span class="eyebrow">
+          <svg class="eyebrow-dots" viewBox="0 0 34 14" aria-hidden="true">
+            <circle cx="7" cy="7" r="6" fill="currentColor"/>
+            <path d="M16 1a6 6 0 0 1 0 12z" fill="#FEA00A"/>
+            <path d="M24 1a6 6 0 0 1 0 12z" fill="#FFB432"/>
+          </svg>
+          <span>Open to Collaboration</span>
+        </span>
+        <h2 class="cta-band-title">Let’s Discuss <span class="accent-span">ML Evaluation</span><svg class="sprout-mark" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 16c1-4 3-7 6-9-1 4-3 7-6 9zm5 2c3-2 7-4 10-4-3 3-6 4-10 4zm-4-7c0-3 1-6 3-8 0 3 0 6-3 8z"/></svg></h2>
+        <a class="split-cta" href="../contact/">
+          <span class="split-cta-label">Connect via Profiles</span>
+          <span class="split-cta-circle" aria-hidden="true">&#8594;</span>
+        </a>
+        <div class="cta-chips-pile" aria-label="Technical focus areas">
+          <span class="pile-chip is-amber" style="--tilt: -4deg;">LLM Evaluation</span>
+          <span class="pile-chip is-dark" style="--tilt: 3deg;">Split-Conformal Intervals</span>
+          <span class="pile-chip is-amber" style="--tilt: -2deg;">Computer Vision</span>
+          <span class="pile-chip is-dark" style="--tilt: 4deg;">Data Engineering</span>
+          <span class="pile-chip is-amber" style="--tilt: -3deg;">Benchmarking</span>
+          <span class="pile-chip is-dark" style="--tilt: 2deg;">Python &amp; FastAPI</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-light" id="contact">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">
+            <svg class="eyebrow-dots" viewBox="0 0 34 14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="currentColor"/><path d="M16 1a6 6 0 0 1 0 12z" fill="#FEA00A"/><path d="M24 1a6 6 0 0 1 0 12z" fill="#FFB432"/></svg>
+            <span>Contact</span>
+          </span>
+          <h2 class="section-title">Let’s Connect for <span class="accent-span">AI Projects</span><svg class="sprout-mark" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 16c1-4 3-7 6-9-1 4-3 7-6 9zm5 2c3-2 7-4 10-4-3 3-6 4-10 4zm-4-7c0-3 1-6 3-8 0 3 0 6-3 8z"/></svg></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-channels-card">
+            <h3>Verified Public Profiles</h3>
+            <p>For questions about a project, its evaluation setup, or research and AI engineering internship opportunities, connect directly through my verified profiles below.</p>
+            <div class="channel-list">
+              <a class="channel-tile" href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="channel-name">LinkedIn</div>
+                  <div class="channel-handle">dinesh-s-j-780340285</div>
+                </div>
+                <span class="circle-arrow-btn" aria-hidden="true">&#8599;</span>
+              </a>
+              <a class="channel-tile" href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="channel-name">GitHub</div>
+                  <div class="channel-handle">@Dinesh0401</div>
+                </div>
+                <span class="circle-arrow-btn" aria-hidden="true">&#8599;</span>
+              </a>
+              <a class="channel-tile" href="https://medium.com/@dineshsj" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="channel-name">Medium</div>
+                  <div class="channel-handle">@dineshsj</div>
+                </div>
+                <span class="circle-arrow-btn" aria-hidden="true">&#8599;</span>
+              </a>
+              <a class="channel-tile" href="../projects/">
+                <div>
+                  <div class="channel-name">Case Studies</div>
+                  <div class="channel-handle">Inspect repos &amp; limits</div>
+                </div>
+                <span class="circle-arrow-btn" aria-hidden="true">&#8594;</span>
+              </a>
+            </div>
+            <div class="contact-note-box">
+              <strong>Direct intake status:</strong> The web contact form and public email address are intentionally hidden in this draft until a verified delivery destination is added. Use LinkedIn or GitHub in the meantime.
+            </div>
+          </div>
+
+          <div class="contact-sidebar">
+            <div class="contact-info-dark">
+              <div>
+                <h3>Academic Focus</h3>
+                <p>B.Tech, Computer Science and Business Systems</p>
+                <p>Knowledge Institute of Technology &middot; Expected graduation 2027</p>
+              </div>
+              <div>
+                <h3>Collaboration Topics</h3>
+                <p>LLM evaluation, time-series forecast uncertainty, computer vision review workflows, and data engineering.</p>
+              </div>
+              <div>
+                <h3>Public Profiles</h3>
+                <p><a href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer">github.com/Dinesh0401</a></p>
+                <p><a href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer">linkedin.com/in/dinesh-s-j-780340285</a></p>
+              </div>
+            </div>
+            <div class="contact-social-amber">
+              <h3>Stay Connected</h3>
+              <div class="social-circle-row">
+                <a class="social-circle" href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GH</a>
+                <a class="social-circle" href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">in</a>
+                <a class="social-circle" href="https://medium.com/@dineshsj" target="_blank" rel="noopener noreferrer" aria-label="Medium profile">M</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="topic-strip" aria-label="AI engineering focus areas">
+      <div class="topic-track">
+        <span class="topic-item">LLM Evaluation</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Time-Series Forecasting</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Computer Vision</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">Data Engineering</span>
+        <span class="topic-star" aria-hidden="true">&#10022;</span>
+        <span class="topic-item">ML Reliability</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <h2 class="footer-top-heading">Let’s <span class="accent-span">Connect</span> there</h2>
+        <a class="split-cta" href="../contact/">
+          <span class="split-cta-label">Contact Me</span>
+          <span class="split-cta-circle" aria-hidden="true">&#8594;</span>
+        </a>
+      </div>
+
+      <div class="footer-cols">
+        <div>
+          <a class="brand" href="../index.html" style="color: var(--text-primary); padding: 0;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5h10l-4 6H4l4-6zm2 8h10l-4 6H6l4-6z"/></svg>
+            </span>
+            <span>Dinesh<span class="brand-dot">.</span></span>
+          </a>
+          <p style="margin-top: 14px; color: var(--text-secondary); font-size: 0.94rem;">
+            AI engineering student exploring machine learning reliability, LLM evaluation, time-series forecasting, and computer vision.
+          </p>
+          <div class="footer-socials">
+            <a class="footer-social-btn" href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GH</a>
+            <a class="footer-social-btn" href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">in</a>
+            <a class="footer-social-btn" href="https://medium.com/@dineshsj" target="_blank" rel="noopener noreferrer" aria-label="Medium profile">M</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Navigation</div>
+          <ul class="footer-list">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../expertise/">Expertise</a></li>
+            <li><a href="../projects/">Projects</a></li>
+            <li><a href="../writing/">Writing</a></li>
+            <li><a href="../about/">About</a></li>
+            <li><a href="../faq/">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Verified Profiles</div>
+          <ul class="footer-list">
+            <li><a href="https://github.com/Dinesh0401" target="_blank" rel="noopener noreferrer">GitHub &middot; @Dinesh0401</a></li>
+            <li><a href="https://www.linkedin.com/in/dinesh-s-j-780340285" target="_blank" rel="noopener noreferrer">LinkedIn &middot; Dinesh S J</a></li>
+            <li><a href="https://medium.com/@dineshsj" target="_blank" rel="noopener noreferrer">Medium &middot; @dineshsj</a></li>
+            <li><a href="../contact/">Contact Channels</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Project Evidence</div>
+          <ul class="footer-list">
+            <li><a href="../projects/sensorguard-ai/">SensorGuard AI</a></li>
+            <li><a href="../projects/access-obstacle-atlas/">Access Obstacle Atlas</a></li>
+            <li><a href="../projects/banking77-intent-evaluation/">Banking77 Evaluation</a></li>
+            <li><a href="../expertise/llm-evaluation/">LLM Evaluation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <div class="container footer-legal-inner">
+        <p>Copyright &copy; 2026 <span class="footer-legal-brand">Dinesh S J</span>. Built from verified project documentation.</p>
+        <p>Expected graduation &middot; 2027</p>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

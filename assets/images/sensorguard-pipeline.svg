@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="SensorGuard AI chronological split and FastAPI architecture diagram">
+  <rect width="720" height="420" fill="#F4F3E8"/>
+  <rect x="24" y="24" width="672" height="372" rx="18" fill="#FFFFFF" stroke="#1A120A" stroke-opacity="0.14"/>
+  <text x="52" y="64" font-family="'Bricolage Grotesque', 'Segoe UI', sans-serif" font-size="20" font-weight="800" fill="#1A120A">60 / 20 / 20 Chronological Split &amp; Dual Replay Architecture</text>
+  <!-- Split bar -->
+  <rect x="52" y="92" width="370" height="44" rx="8" fill="#1A120A"/>
+  <text x="237" y="119" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">60% Train (Persistence / Ridge)</text>
+  <rect x="430" y="92" width="118" height="44" rx="8" fill="#FEA00A"/>
+  <text x="489" y="119" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="13" font-weight="700" fill="#1A120A">20% Calibrate</text>
+  <rect x="556" y="92" width="112" height="44" rx="8" fill="#ECEAE0" stroke="#1A120A"/>
+  <text x="612" y="119" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="13" font-weight="700" fill="#1A120A">20% Test</text>
+
+  <!-- Two pipeline cards -->
+  <rect x="52" y="168" width="292" height="196" rx="14" fill="#1A120A"/>
+  <text x="74" y="202" font-family="'Bricolage Grotesque', sans-serif" font-size="17" font-weight="700" fill="#FEA00A">Seeded Synthetic Benchmark</text>
+  <text x="74" y="232" font-family="'DM Sans', sans-serif" font-size="13" fill="#F4F3E8">• Hourly PM2.5-like series</text>
+  <text x="74" y="258" font-family="'DM Sans', sans-serif" font-size="13" fill="#F4F3E8">• 4 controlled outage patterns</text>
+  <text x="74" y="284" font-family="'DM Sans', sans-serif" font-size="13" fill="#F4F3E8">• Split-conformal interval width</text>
+  <text x="74" y="310" font-family="'DM Sans', sans-serif" font-size="13" fill="#F4F3E8">• CLI + read-only FastAPI API</text>
+  <text x="74" y="342" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#FEA00A">Outputs: MAE, coverage, retained %</text>
+
+  <rect x="376" y="168" width="292" height="196" rx="14" fill="#F4F3E8" stroke="#1A120A" stroke-width="1.5"/>
+  <text x="398" y="202" font-family="'Bricolage Grotesque', sans-serif" font-size="17" font-weight="700" fill="#1A120A">OpenAQ Historical Replay</text>
+  <text x="398" y="232" font-family="'DM Sans', sans-serif" font-size="13" fill="#564D43">• Records sensor provenance</text>
+  <text x="398" y="258" font-family="'DM Sans', sans-serif" font-size="13" fill="#564D43">• Replays cutoff availability</text>
+  <text x="398" y="284" font-family="'DM Sans', sans-serif" font-size="13" fill="#564D43">• Freshness gate audit log</text>
+  <text x="398" y="310" font-family="'DM Sans', sans-serif" font-size="13" fill="#564D43">• Provider API access required</text>
+  <text x="398" y="342" font-family="'DM Sans', sans-serif" font-size="12" font-weight="700" fill="#945100">Real-world validation: future work</text>
+</svg>

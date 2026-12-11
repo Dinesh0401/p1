@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="AI engineering evaluation workbench schematic for Dinesh S J">
+  <rect width="960" height="440" fill="#1A120A"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="88" x2="960" y2="88"/><line x1="0" y1="176" x2="960" y2="176"/>
+    <line x1="0" y1="264" x2="960" y2="264"/><line x1="0" y1="352" x2="960" y2="352"/>
+    <line x1="160" y1="0" x2="160" y2="440"/><line x1="320" y1="0" x2="320" y2="440"/>
+    <line x1="480" y1="0" x2="480" y2="440"/><line x1="640" y1="0" x2="640" y2="440"/>
+    <line x1="800" y1="0" x2="800" y2="440"/>
+  </g>
+  <rect x="52" y="48" width="268" height="344" rx="16" fill="#261E15" stroke="#FEA00A" stroke-width="1.5"/>
+  <text x="72" y="90" font-family="'Bricolage Grotesque', sans-serif" font-size="16" font-weight="800" fill="#FEA00A">01 · Question &amp; Baseline</text>
+  <text x="76" y="124" font-family="'DM Sans', sans-serif" font-size="14" fill="#F4F3E8">Fixed data splits</text>
+  <text x="76" y="150" font-family="'DM Sans', sans-serif" font-size="14" fill="#F4F3E8">Simple baseline first</text>
+  <rect x="76" y="184" width="220" height="10" rx="5" fill="#1A120A"/>
+  <rect x="76" y="184" width="160" height="10" rx="5" fill="#FEA00A"/>
+  <text x="76" y="232" font-family="'DM Sans', sans-serif" font-size="13" fill="#C5BEB4">Focus: Failure Modes</text>
+  <text x="76" y="258" font-family="'DM Sans', sans-serif" font-size="13" fill="#C5BEB4">Missing Observations</text>
+  <text x="76" y="284" font-family="'DM Sans', sans-serif" font-size="13" fill="#C5BEB4">Label Ambiguity</text>
+  <text x="76" y="310" font-family="'DM Sans', sans-serif" font-size="13" fill="#C5BEB4">Reviewer Disagreement</text>
+
+  <rect x="346" y="48" width="268" height="344" rx="16" fill="#261E15" stroke="#3D3125"/>
+  <text x="370" y="90" font-family="'Bricolage Grotesque', sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">02 · Evaluation Setup</text>
+  <text x="370" y="124" font-family="'DM Sans', sans-serif" font-size="14" fill="#C5BEB4">Banking77 · 77 intents</text>
+  <text x="370" y="150" font-family="'DM Sans', sans-serif" font-size="14" fill="#C5BEB4">SensorGuard · 4 outages</text>
+  <text x="370" y="176" font-family="'DM Sans', sans-serif" font-size="14" fill="#C5BEB4">Atlas · 250 test patches</text>
+  <circle cx="480" cy="280" r="64" fill="none" stroke="#FEA00A" stroke-width="10" stroke-dasharray="280 120"/>
+  <text x="480" y="287" text-anchor="middle" font-family="'Bricolage Grotesque', sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">SCOPE</text>
+
+  <rect x="640" y="48" width="268" height="344" rx="16" fill="#FEA00A"/>
+  <text x="664" y="90" font-family="'Bricolage Grotesque', sans-serif" font-size="18" font-weight="800" fill="#1A120A">03 · Documented Limits</text>
+  <text x="664" y="126" font-family="'DM Sans', sans-serif" font-size="14" font-weight="600" fill="#1A120A">Report both positives and</text>
+  <text x="664" y="148" font-family="'DM Sans', sans-serif" font-size="14" font-weight="600" fill="#1A120A">negative findings clearly.</text>
+  <rect x="664" y="190" width="220" height="72" rx="12" fill="#1A120A"/>
+  <text x="682" y="220" font-family="'DM Sans', sans-serif" font-size="13" font-weight="700" fill="#FEA00A">B.Tech CSBS · KIOT</text>
+  <text x="682" y="244" font-family="'DM Sans', sans-serif" font-size="13" fill="#FFFFFF">Expected graduation · 2027</text>
+  <rect x="664" y="294" width="220" height="44" rx="22" fill="#FFFFFF"/>
+  <text x="774" y="321" text-anchor="middle" font-family="'DM Sans', sans-serif" font-size="12" font-weight="800" fill="#1A120A">Visual Still Pending Approval</text>
+</svg>
